@@ -25,8 +25,21 @@ let nameList = [];
 
 let nameNumber = Number(prompt("Kaç Adet Isim Gireceksiniz"));
 
+let i;
+let name = prompt((i + 1) + ". Ismi Giriniz");
 for (let i = 0; i < nameNumber; i++) {
-  let name = prompt((i + 1) + ". Ismi Giriniz");
   nameList.push(name);
   console.log(nameList);
 }
+
+
+let searchName = prompt("Aranacak Ismi Giriniz");
+
+let count = 0;
+for (let i = 0; i < nameList.length; i++) {
+  if(nameList[i] === searchName){
+    count++;
+  }
+}
+
+console.log(`Aranan Isim : ${searchName} Toplam Giriş Sayısı : ${count}`);
