@@ -1,0 +1,22 @@
+/*
+
+Kullanıcıdan Alınan İsimler Arasında Arama ve Sayma
+
+1) Kullanıcıdan kaç adet isim girmek istediği bilgisi alınacaktır.
+2) Girilen sayı kadar:
+
+    Kullanıcıdan isim alınacak
+    Alınan isimler bir diziye eklenecektir
+    Her eklemeden sonra mevcut isim console’a yazdırılacaktır
+
+3) Daha sonra kullanıcıdan aranacak bir isim alınacaktır.
+4) Dizi baştan sona gezilerek:
+
+    Aranan ismin kaç kez geçtiği sayılacaktır.
+
+5) Sonuç:
+
+    İsim bulunduysa kaç kez geçtiği
+    Bulunamadıysa uygun mesaj ile console’a yazdırılacaktır.
+
+*/
