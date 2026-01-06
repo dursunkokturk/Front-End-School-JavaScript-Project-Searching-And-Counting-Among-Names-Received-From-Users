@@ -20,3 +20,13 @@ Kullanıcıdan Alınan İsimler Arasında Arama ve Sayma
     Bulunamadıysa uygun mesaj ile console’a yazdırılacaktır.
 
 */
+
+let nameList = [];
+
+let nameNumber = Number(prompt("Kaç Adet Isim Gireceksiniz"));
+
+for (let i = 0; i < nameNumber; i++) {
+  let name = prompt((i + 1) + ". Ismi Giriniz");
+  nameList.push(name);
+  console.log(nameList);
+}
