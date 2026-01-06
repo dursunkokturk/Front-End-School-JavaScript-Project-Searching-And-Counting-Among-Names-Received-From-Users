@@ -25,11 +25,10 @@ let nameList = [];
 
 let nameNumber = Number(prompt("Kaç Adet Isim Gireceksiniz"));
 
-let i;
-let name = prompt((i + 1) + ". Ismi Giriniz");
 for (let i = 0; i < nameNumber; i++) {
+  let name = prompt((i + 1) + ". Ismi Giriniz");
   nameList.push(name);
-  console.log(nameList);
+  console.log(`Güncel Liste : ${nameList}`);
 }
 
 
